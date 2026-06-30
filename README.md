@@ -1,70 +1,52 @@
-# Getting Started with Create React App
+# React Posts & Analytics Application 📝
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A feature-rich Single Page Application (SPA) built with React that implements a complete CRUD workflow for managing blog posts. This project focuses on professional architectural patterns in React, including global authentication state, client-side routing, advanced data filtering, custom hooks, and transitional UI animations.
 
-## Available Scripts
+Based on educational materials by **Ulbi TV** with custom extensions.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🛠 Features Breakdown
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🔐 Authentication & Global State
+*   **Login & Logout System:** Secure routing context that prevents unauthenticated users from viewing the dashboard. 
+*   **Persistent Auth Navbar:** Top navigation bar equipped with a dynamic "Log out" button, changing state globally upon user action.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🛣 Multi-Page Routing (SPA)
+*   **React Router Integration:** Full client-side routing with separate views for different sections of the app without page reloads.
+*   **Dynamic Subpages:** Supports dedicated dynamic routes (e.g., clicking "Open" on a post redirects the user to a detailed single-post view).
+*   **Static Pages:** "About" page integration alongside the main "Posts" dashboard.
 
-### `npm test`
+### ⚡ Post Management & CRUD
+*   **Dynamic Data Fetching:** Integrating with [JSONPlaceholder](https://jsonplaceholder.typicode.com/) API via **Axios** to fetch realistic mock posts.
+*   **Interactive Modals:** A reusable modal window triggered via the UI to easily add new entities.
+*   **Smooth Item Removal:** Deleting posts is enhanced with fluid fade-out animations using `React Transition Group`.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🔍 Search, Sorting & Pagination
+*   **Live Search Query:** Immediate, optimized post filtering by typing in the search bar.
+*   **Drop-down Sorting:** Sort posts dynamically by Title or Description.
+*   **Custom Pagination & Limits:** Control over how many posts are displayed per page (e.g., 10 posts view limit) with seamless pagination switching.
 
-### `npm run build`
+### 📐 Architecture & Clean Code
+*   **Custom Hooks Separation:** Business logic is decoupled using hooks like `usePosts` (for complex filtering/sorting) and `useFetching` (for asynchronous API status, handling loading spinners, and error catch blocks).
+*   **Atomic UI Kit:** Clean, isolated, reusable UI elements such as custom Inputs, Buttons, and Selects styled via CSS Modules.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+*   **Core:** React.js (Functional Components, Hooks)
+*   **Routing:** React Router DOM
+*   **HTTP Client:** Axios
+*   **Animations:** React Transition Group
+*   **Styling:** CSS Modules / Custom CSS
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 💻 Local Installation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Ensure you have [Node.js](https://nodejs.org/) installed, then follow these steps:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/aleksandermazai/posts-react.git](https://github.com/aleksandermazai/posts-react.git)
